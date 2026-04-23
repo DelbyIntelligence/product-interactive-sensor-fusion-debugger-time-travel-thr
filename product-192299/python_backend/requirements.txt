@@ -1,0 +1,23 @@
+# FEM and Physics
+numpy>=1.24.0
+scipy>=1.10.0
+# fenics>=2019.1.0  # Uncomment for production FEM
+# solidspy>=1.1.0   # Alternative FEM library
+
+# Deep Learning & RL
+torch>=2.0.0
+# stable-baselines3>=2.0.0  # Alternative RL implementations
+
+# API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+websockets>=11.0
+
+# Visualization & Data
+matplotlib>=3.7.0
+plotly>=5.17.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0

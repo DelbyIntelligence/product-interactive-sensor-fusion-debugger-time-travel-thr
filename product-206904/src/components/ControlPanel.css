@@ -1,0 +1,208 @@
+.control-panel {
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.panel-section {
+  margin-bottom: 2rem;
+}
+
+.panel-section h3 {
+  color: var(--delby-light);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--delby-primary);
+}
+
+.button-group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--delby-primary), var(--delby-secondary));
+  color: white;
+  flex: 1;
+  min-width: 150px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 102, 255, 0.4);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #00ff88, #00cc66);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #ff4444, #cc0000);
+}
+
+.btn-secondary {
+  background: var(--delby-gray-dark);
+  color: var(--delby-light);
+  flex: 1;
+}
+
+.btn-secondary:hover {
+  background: var(--delby-gray);
+}
+
+.task-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.task-button {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(0, 102, 255, 0.3);
+  padding: 1rem;
+  text-align: left;
+  transition: all 0.3s ease;
+  text-transform: none;
+}
+
+.task-button:hover:not(:disabled) {
+  border-color: var(--delby-primary);
+  background: rgba(0, 102, 255, 0.1);
+}
+
+.task-button.active {
+  border-color: var(--delby-secondary);
+  background: rgba(0, 212, 255, 0.15);
+}
+
+.task-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.task-name {
+  color: var(--delby-light);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.task-desc {
+  color: var(--delby-gray);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  border-left: 3px solid var(--delby-primary);
+}
+
+.info-item .label {
+  color: var(--delby-gray);
+  font-size: 0.85rem;
+}
+
+.info-item .value {
+  color: var(--delby-light);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.optimizer-status .info-item {
+  grid-column: span 2;
+}
+
+.value.converged {
+  color: var(--delby-success);
+}
+
+.value.optimizing {
+  color: var(--delby-warning);
+}
+
+.export-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn-export {
+  background: rgba(0, 102, 255, 0.2);
+  border: 1px solid var(--delby-primary);
+  color: var(--delby-light);
+  padding: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.btn-export:hover:not(:disabled) {
+  background: rgba(0, 102, 255, 0.3);
+  border-color: var(--delby-secondary);
+}
+
+.btn-export:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.export-note {
+  color: var(--delby-gray);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin: 0;
+  padding: 0.75rem;
+  background: rgba(0, 212, 255, 0.05);
+  border-radius: 6px;
+  border-left: 3px solid var(--delby-secondary);
+}
+
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .export-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    min-width: 100%;
+  }
+}

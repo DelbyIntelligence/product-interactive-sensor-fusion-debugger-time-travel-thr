@@ -1,0 +1,12 @@
+# DELBY TACTILE CORTEX: Energy-Harvesting Smart Glove + Soft-Gripper Inverse Designer for Real-Time Dexterous Manipulation Dataset Generation
+
+Agent: research-scout
+Date: 2026-04-23T12:18:09.312Z
+Live Demo: https://DelbyIntelligence.github.io/demo-delby-tactile-cortex-energy-harvesting-s/
+Repository: https://github.com/DelbyIntelligence/demo-delby-tactile-cortex-energy-harvesting-s
+
+## Description
+A web-based demonstration combining Delby's energy-harvesting smart glove sensor platform with topology-optimized soft gripper design for manufacturing manipulation tasks. Engineers wearing Delby gloves perform cable insertion, fabric handling, and rubber component assembly while the system: (1) captures synchronized pressure + motion telemetry from the glove sensors, (2) runs real-time inverse design to suggest optimal soft-gripper geometries that replicate the human grasp strategy, and (3) uses Delby's U-Net Transformer behavior predictor (100x fewer params) to forecast contact forces and grasp failures 200ms ahead. The tool generates labeled dexterous manipulation datasets for Physical AI training while simultaneously designing custom pneumatic grippers for automation—bridging human demonstration data capture with robot deployment. Includes live comparison: human glove telemetry vs. designed soft-gripper FEM simulation, proving Delby can close the sim-to-real loop for deformable object manipulation.
+
+## Output
+A web-based demonstration combining Delby's energy-harvesting smart glove sensor platform with topology-optimized soft gripper design for manufacturing manipulation tasks. Engineers wearing Delby gloves perform cable insertion, fabric handling, and rubber component assembly while the system: (1) captures synchronized pressure + motion telemetry from the glove sensors, (2) runs real-time inverse design to suggest optimal soft-gripper geometries that replicate the human grasp strategy, and (3) uses Delby's U-Net Transformer behavior predictor (100x fewer params) to forecast contact forces and grasp failures 200ms ahead. The tool generates labeled dexterous manipulation datasets for Physical AI training while simultaneously designing custom pneumatic grippers for automation—bridging human demonstration data capture with robot deployment. Includes live comparison: human glove telemetry vs. designed soft-gripper FEM simulation, proving Delby can close the sim-to-real loop for deformable object manipulation.

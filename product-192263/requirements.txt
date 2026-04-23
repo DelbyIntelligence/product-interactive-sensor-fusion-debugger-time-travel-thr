@@ -1,0 +1,8 @@
+# Shadow Hand Coupling Optimization Backend
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Optional: For advanced features
+# jax>=0.4.0  # For autodiff through contact dynamics
+# isaaclab>=3.0.0  # For physics simulation
+# torch>=2.0.0  # For neural network grasp quality
